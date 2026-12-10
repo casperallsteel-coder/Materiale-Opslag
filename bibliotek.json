@@ -1,0 +1,3669 @@
+{
+    "version":  1,
+    "updatedAt":  "2026-12-10T12:00:00Z",
+    "items":  [
+                  {
+                      "code":  "90000010",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "1",
+                      "variant":  "DC01",
+                      "desc":  "PLADE 1 MM DC01AM",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000091",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "1.25",
+                      "variant":  "SPO",
+                      "desc":  "SPO PLADE 1,25 mm",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000015",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "1.5",
+                      "variant":  "DC01",
+                      "desc":  "PLADE 1,5 MM DC 01 AM",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000020",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "2",
+                      "variant":  "DC01",
+                      "desc":  "PLADE 2 MM DC01 AM",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000025",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "2.5",
+                      "variant":  "DC01",
+                      "desc":  "PLADE 2,50 MM DC01 AM",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000030",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "3",
+                      "variant":  "DC01",
+                      "desc":  "Plade DC01AM 2,99 mm",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000040",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "4",
+                      "variant":  "S235 dec.",
+                      "desc":  "S235JR/S240 decaperede 4,0 mm",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000050",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "5",
+                      "variant":  "S235 dec.",
+                      "desc":  "S235JR/S240 decaperede 5,0 mm",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000060",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "6",
+                      "variant":  "S235 dec.",
+                      "desc":  "S235JR/S240 decaperede 6,0 mm",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000080",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "8",
+                      "variant":  "S235 dec.",
+                      "desc":  "S235JR/S240 decaperede 8,0 mm",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000070",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "8",
+                      "variant":  "S420MCD",
+                      "desc":  "Varmtvalsede decaperede 8 mm plade S420MCD",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000001",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "10",
+                      "variant":  "S235 dec.",
+                      "desc":  "S235JR/S240 decaperede 10,0 mm",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000009",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "12",
+                      "variant":  "S235 dec.",
+                      "desc":  "S235JR/S240 decaperede 12,0 mm",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "92000150",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "15",
+                      "variant":  "Decaperet",
+                      "desc":  "15,0 mm Varmtvalsede decaperede plade",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000002",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "20",
+                      "variant":  "RAEX 250C",
+                      "desc":  "PLADE 20 MM RAEX 250 C LASER",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000207",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "3",
+                      "variant":  "S355J2C+N",
+                      "desc":  "3,0 mm Varmtvalsede plade S355J2C+N (Si 0,15-0,25%)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000041",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "3",
+                      "variant":  "St.52/S355",
+                      "desc":  "SPO PLADE 3 MM St.52 S355",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000208",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "4",
+                      "variant":  "S355J2C+N",
+                      "desc":  "4,0 mm Varmtvalsede plade S355J2C+ N (Si 0,15-0,25%)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000209",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "5",
+                      "variant":  "S355J2C+N",
+                      "desc":  "5,0 mm Varmtvalsede plade S355J2C+N (Si 0,15-0,25%)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000057",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "5",
+                      "variant":  "S355 dec.",
+                      "desc":  "PLADE 5 MM S355 Decaperet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000210",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "6",
+                      "variant":  "S355J2C+N",
+                      "desc":  "6,0 mm Varmtvalsede plade S355J2C+N (Si 0,15-0,25%)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000073",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "6",
+                      "variant":  "S355 MC",
+                      "desc":  "Varmtvalsede decaperede 6mm S355 MC Laser",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000211",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "8",
+                      "variant":  "S355J2C+N",
+                      "desc":  "8,0 mm Varmtvalsede plade S355J2C+N (Si 0,15-0,25%)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000082",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "8",
+                      "variant":  "St.52/S355",
+                      "desc":  "SPO PLADE 8 MM St.52",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000212",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "10",
+                      "variant":  "S355J2C+N",
+                      "desc":  "10,0 mm Varmtvalsede plade S355J2C+ N (Si 0,15-0,25%)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000092",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "10",
+                      "variant":  "S355 MC",
+                      "desc":  "10 MM Varmtvalsede dec. S355 MC",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000213",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "15",
+                      "variant":  "S355J2C+N",
+                      "desc":  "15,0 mm Varmtvalsede plade S355J2C+ N (Si 0,15-0,25%)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "92000015",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "15",
+                      "variant":  "St.52/S355",
+                      "desc":  "PLADE 15 MM stål 52",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000215",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "12",
+                      "variant":  "S355J2C+N",
+                      "desc":  "12,0 mm Varmtvalsede plade S355J2C+ N (Si 0,15-0,25%)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "92000012",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "12",
+                      "variant":  "St.52/S355",
+                      "desc":  "PLADE 12 MM stål 52",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000216",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "20",
+                      "variant":  "S355J2C+N",
+                      "desc":  "20,0 mm Varmtvalsede plade S355J2C+ N (Si 0,15-0,25%)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "92000020",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "20",
+                      "variant":  "St.52/S355",
+                      "desc":  "PLADE 20 MM stål 52 S355J2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000217",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "25",
+                      "variant":  "S355J2C+N",
+                      "desc":  "25,0 mm Varmtvalsede plade S355J2C+ N (Si 0,15-0,25%)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000069",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "25",
+                      "variant":  "St.52/S355",
+                      "desc":  "SPO PLADE 25 MM",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "92000002",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "2",
+                      "variant":  "St.52/S355",
+                      "desc":  "SPO PLADE 2 MM St.52 S355",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "92000030",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "30",
+                      "variant":  "St.52/S355",
+                      "desc":  "Varmtvalsede plader 30 mm S355",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000181",
+                      "type":  "plate",
+                      "materialId":  "varmgalv",
+                      "dimKey":  "0.5",
+                      "variant":  "DX51D+Z275",
+                      "desc":  "Varmgalvaniserede finplade 0,5 DX51D+Z275",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000088",
+                      "type":  "plate",
+                      "materialId":  "varmgalv",
+                      "dimKey":  "0.6",
+                      "variant":  "DX51D+Z275",
+                      "desc":  "Varmtgalvaniserede finplader 0,60 mm DX51D+Z27",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000162",
+                      "type":  "plate",
+                      "materialId":  "varmgalv",
+                      "dimKey":  "0.7",
+                      "variant":  "DX51D+Z275",
+                      "desc":  "Varmgalvaniserede finplade 0,70 DX51D+Z275",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000167",
+                      "type":  "plate",
+                      "materialId":  "varmgalv",
+                      "dimKey":  "0.9",
+                      "variant":  "DX51D+Z275",
+                      "desc":  "Varmgalvaniserede finplade 0,90 DX51D+Z275",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000052",
+                      "type":  "plate",
+                      "materialId":  "varmgalv",
+                      "dimKey":  "1",
+                      "variant":  "DX51D+Z275",
+                      "desc":  "Varmgalvaniserede finplade 1 mm DX51D EL S250GD+Z275",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000071",
+                      "type":  "plate",
+                      "materialId":  "varmgalv",
+                      "dimKey":  "1.25",
+                      "variant":  "DX51D+Z275",
+                      "desc":  "Varmgalvaniserede finplade 1,25 DX51D+Z275",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000058",
+                      "type":  "plate",
+                      "materialId":  "varmgalv",
+                      "dimKey":  "1.5",
+                      "variant":  "DX51D+Z275",
+                      "desc":  "Varmgalvaniserede finplade 1,5 mm DX51D+Z275",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000024",
+                      "type":  "plate",
+                      "materialId":  "varmgalv",
+                      "dimKey":  "2",
+                      "variant":  "DX51D+Z275",
+                      "desc":  "Varmgalvaniserede finplade 2,0 DX51D+Z275",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000059",
+                      "type":  "plate",
+                      "materialId":  "varmgalv",
+                      "dimKey":  "2.5",
+                      "variant":  "DX51D+Z275",
+                      "desc":  "Varmgalvaniserede finplade 2,5 DX51D+Z275",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000099",
+                      "type":  "plate",
+                      "materialId":  "varmgalv",
+                      "dimKey":  "3",
+                      "variant":  "DX51D+Z275",
+                      "desc":  "Varmgalvaniserede finplade 3,0 DX51D+Z27",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000121",
+                      "type":  "plate",
+                      "materialId":  "varmgalv",
+                      "dimKey":  "4",
+                      "variant":  "DX51D+Z275",
+                      "desc":  "Varmgalvaniserede finplade 4,0 DX51D+Z275",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000125",
+                      "type":  "plate",
+                      "materialId":  "varmgalv",
+                      "dimKey":  "5",
+                      "variant":  "DX51D+Z275",
+                      "desc":  "Varmtgalvaniserede finplade 5,00 mm DX51D+Z275",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030207",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "0.7",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfrie stålplader 0,7 mm. EN 1.4301 bejdset",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030208",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "0.8",
+                      "variant":  "EN 1.4301",
+                      "desc":  "Rustfri stålplade 0,8mm. EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030100",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "1",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri stålplade 1mm. slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030101",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "1",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri stålplade 1mm. 304 Bejdset",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030215",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "1.5",
+                      "variant":  "Bejdset 2B",
+                      "desc":  "Rustfri stålplade 1,5mm. 1,4301 2B",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030150",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "1.5",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri stålpl 1.5mm. slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030200",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "2",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri stålplade 2mm. slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030220",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "2",
+                      "variant":  "Bejdset 2B",
+                      "desc":  "Rustfri stålplade 2.0mm. 304 bejdset 2B",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030250",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "2.5",
+                      "variant":  "",
+                      "desc":  "Rustfri stålplade 2.5mm.",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030223",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "2.5",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri stålplade 2.5mm. Slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030300",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "3",
+                      "variant":  "Bejdset 2B",
+                      "desc":  "Rustfri stålplade 3.0 mm Bejdset 2B",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030302",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "3",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri stålplade 3 mm. slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030400",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "4",
+                      "variant":  "Bejdset 2B",
+                      "desc":  "Rustfri stålplade 4.0mm. 304 bejset 2B",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030159",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "4",
+                      "variant":  "Slebet K240",
+                      "desc":  "Rustfri Koldtvalset stålplade 4 mm Slebet K240 EN 1.4301 / 1.4307, Med folie",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030105",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "5",
+                      "variant":  "",
+                      "desc":  "Rustfri stålplade 5 mm",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030158",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "5",
+                      "variant":  "Slebet K240",
+                      "desc":  "Rustfri Koldtvalset stålplade 5 mm Slebet K240 EN 1.4301 / 1.4307, Med folie",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030600",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "6",
+                      "variant":  "Bejdset 2B",
+                      "desc":  "Rustfri stålplade 6.0mm 304 bejdset 2B",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030306",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "6",
+                      "variant":  "Slebet K240",
+                      "desc":  "Rustfri Koldtvalset stålplade 6 mm Slebet K240 EN 1.4301 / 1.4307, Med folie",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030800",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "8",
+                      "variant":  "304",
+                      "desc":  "Rustfri stålplade 8.0mm. 304",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030110",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "10",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri stålplade 10 mm 304 bejset",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030113",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "12",
+                      "variant":  "EN 1.4301",
+                      "desc":  "Rustfri stålplade 12 mm EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030149",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "15",
+                      "variant":  "Varmvalset",
+                      "desc":  "Rustfri stålplade varmvalsede 15,00 mm",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030237",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "20",
+                      "variant":  "",
+                      "desc":  "Rustfrie stålplade 20mm",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030203",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "0.5",
+                      "variant":  "316L",
+                      "desc":  "Rustfri stålplade 0,5mm. 316l (SYREFAST)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030234",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "0.8",
+                      "variant":  "EN 1.4404",
+                      "desc":  "Rustfri stålplade 0,8mm. EN 1.4404",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030115",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "1",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri stålplade 1mm. bejdset AISI 316",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030114",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "1",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri stålplade 1mm. slebet AISI 316",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030127",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "1.25",
+                      "variant":  "316",
+                      "desc":  "Rustfri stålpl 1.25mm. 316",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030151",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "1.5",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri stålpl 1.5mm. bejset Syrefast 316",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030227",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "1.5",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri stålplader 1,5 mm EN1.4404/316 Slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030221",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "2",
+                      "variant":  "316",
+                      "desc":  "Rustfri stålplade 2.0mm. syrefast (316)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030224",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "2.5",
+                      "variant":  "316",
+                      "desc":  "Rustfri stålplade 2.5mm. syrefast (316)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030409",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "3",
+                      "variant":  "m. folie",
+                      "desc":  "Rustfri stålplade 3.0mm syrefast med folie",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030307",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "3",
+                      "variant":  "Varmvalset",
+                      "desc":  "Rustfri varmvalset plade 3.0 mm syrefast",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030405",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "4",
+                      "variant":  "",
+                      "desc":  "Rustfri stålplade 4.0mm syrefast",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030408",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "4",
+                      "variant":  "m. folie",
+                      "desc":  "Rustfri stålplade 4.0mm syrefast med folie",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030129",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "5",
+                      "variant":  "316",
+                      "desc":  "Rustfri stålplade 5 mm Syrefast 316",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030802",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "8",
+                      "variant":  "316",
+                      "desc":  "Rustfri stålplade 8.0mm. Syrefast 316",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000309",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "0.5",
+                      "variant":  "AlMg3",
+                      "desc":  "ALUPLADE 0,5 MM Almg-3",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000310",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "1",
+                      "variant":  "AlMg3",
+                      "desc":  "ALUPLADE 1,0 MM 5754 H22/32 Almg 3",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000315",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "1.5",
+                      "variant":  "AlMg3",
+                      "desc":  "ALUPLADE 1,5 MM 5754 H22/32 Almg 3",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000323",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "2",
+                      "variant":  "AlMg2",
+                      "desc":  "ALUPLADE 2 MM ALMG 2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000320",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "2",
+                      "variant":  "AlMg3",
+                      "desc":  "ALUPLADE 2 MM 5754 H22/32 ALMG 3",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000331",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "3",
+                      "variant":  "AlMg3",
+                      "desc":  "ALUPLADE 3 MM ALMG-3",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000340",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "4",
+                      "variant":  "AlMg3",
+                      "desc":  "ALUPLADE 4 MM ALMG-3",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000342",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "5",
+                      "variant":  "AlMg3",
+                      "desc":  "ALUPLADE 5 MM almg3",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000345",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "10",
+                      "variant":  "Til laser",
+                      "desc":  "ALUPLADE 10 MM til laser",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000353",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "15",
+                      "variant":  "AlMg3",
+                      "desc":  "ALUPLADE 15 mm 5754 H111",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000356",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "20",
+                      "variant":  "AW-6082",
+                      "desc":  "ALUPLADE 20 MM EN AW-6082",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90083520",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "35x2",
+                      "variant":  "EN10305-3",
+                      "desc":  "Rør svejst ø35x2,0 EN10305-3 CR2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90402520",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x25x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 40x25x2 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90602020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x20x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 60x20x2,0 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000317",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "1.5",
+                      "variant":  "1050A blød",
+                      "desc":  "ALUPLADE 1,5 MM 1050A H14/24 BLØD ALU 99,5%",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90032515",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "25x1.5",
+                      "variant":  "Glødet",
+                      "desc":  "Rustfrie stålrør Ø25x1.5 svejst Glødede EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90083220",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "32x2",
+                      "variant":  "",
+                      "desc":  "Præcisionsstålrør el-svejste Ø32x2,0 EN10305-",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90093025",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "30x2.5",
+                      "variant":  "Sømløs",
+                      "desc":  "Præcisionsstålrør koldtrukner sømløs ø30x2,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90252520",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "25x25x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Præcisionsstålrør el-svejste Rør 25x25x2,0 EN10305-5 6 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90404015",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x40x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 40x40x1,5 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90705020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "70x50x2",
+                      "variant":  "EN10305-3",
+                      "desc":  "Svejste præcisionsstålrør 70x50x2,0 kv. E220+Cr S2 efter EN 10305-3/5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90996031",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "120x60x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede Rør120x60x3 S355 JRH EN 10219",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000357",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "3",
+                      "variant":  "Anodiseret, m. folie",
+                      "desc":  "Aluminiumplade 3mm anodiserbar folie halvhårde",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90303020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "30x30x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Præcisionsstålrør el-svejste 30x30x2,0 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90505020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x50x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 50x50x2 Form 220H varmtvalset Decaperet EN 10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030803",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "8",
+                      "variant":  "2B",
+                      "desc":  "Rustfri stålplade 8.0mm. EN 1.4301 koldvalsede 2B",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91806032",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "80x60x3",
+                      "variant":  "Slebet K240",
+                      "desc":  "Rustfri rør 80x60x3,0 EN 1.4301 Slebet korn 240",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000328",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "2",
+                      "variant":  "Anodiseret, m. folie",
+                      "desc":  "ALUPLADE 2 MM Naturanodiseret 10-15 µm med folie EN AW-5005",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90032529",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "25x2.5",
+                      "variant":  "Bejdset, Ej glødet",
+                      "desc":  "Rustfri rør Ø25x2,5 svejst 1.4307 Bejset, Ej glødet EN-10217-7",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90088022",
+                      "type":  "round_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "88.9x5",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø88,9x5,0 ST.355",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90095050",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x5",
+                      "variant":  "Koldtr. EN10305",
+                      "desc":  "Præcisionsstålrør koldtrukne Ø50x5,0 kv. E235+N efter EN10305-2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90202015",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "20x20x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Præcisionsstålrør el-svejste 20x20x1,5 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90303033",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "30x30x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør Koldformede 30x30x3,0 S235 JRH EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90502020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x20x2",
+                      "variant":  "EN10305-3",
+                      "desc":  "Svejste præcisionsstålrør 50x20x2,0 kv. E220+Cr S2 efter EN 10305-3/5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90995020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "100x50x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformed Rør 100x50x3,0 S235 JRH EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91402020",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "40x20x2",
+                      "variant":  "",
+                      "desc":  "Rustfri svejste rør 40x20x2.0 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90089994",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "273x5",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør svejst Ø273,0x5,0 S235JRH EN10219+10217-1",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90353520",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "35x35x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 35x35x2,0 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90504030",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x40x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede Rør 50x40x3,0 S235 JRH EN 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90505040",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x50x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede rør S235 50x50x4,0 EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90805030",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "80x50x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede Rør 80x50x3,0 S235 JRH EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91083222",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "32x2",
+                      "variant":  "Glødet",
+                      "desc":  "Rustfri rør Ø32x2 EN1.4301/1.4307 Glødet EN 10217-7",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90301515",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "30x15x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 30x15x1,5 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90502021",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x20x2",
+                      "variant":  "Fladoval, EN10305-3",
+                      "desc":  "Fladovale stålrør 50x20x2 EN 10305-3, S3, E195 +CR1",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91083220",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "32x2",
+                      "variant":  "Ej glødet",
+                      "desc":  "Rustfri rør Ø32x2 EN 1.4301 Ej Glødet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90083820",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "38x2",
+                      "variant":  "",
+                      "desc":  "Rør svejst Ø38x2.0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90091620",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "16x2",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø16x2,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91404015",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "40x40x1.5",
+                      "variant":  "",
+                      "desc":  "Rustfristål rør 40x40x1,5 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000346",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "12",
+                      "variant":  "AW-6082",
+                      "desc":  "ALUPLADE 12 MM EN-AW-6082-T6",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90404020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x40x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Præcisionsstålrør el-svejste 40x40x2,0 EN 10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90503020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x30x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Præcisionsstålrør el-svejste 50x30x2,0 EN 10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91151515",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "15x15x1.5",
+                      "variant":  "",
+                      "desc":  "Rustfristål rør 15x15x1,5 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030199",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "1.5",
+                      "variant":  "Slebet DP40",
+                      "desc":  "Rustfrie stålplader 1,5mm EN 1.4301 slebet DP40",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90403015",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x30x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 40x30x1,5 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91505051",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x50x5",
+                      "variant":  "",
+                      "desc":  "Rustfri rør 50x50x5 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000086",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "3",
+                      "variant":  "Corten",
+                      "desc":  "Corten plade 3mm Korrosionstræge stålplade A/S355JOWP",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90083015",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "30x1.5",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø30x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90092525",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "25x2.5",
+                      "variant":  "Sømløs",
+                      "desc":  "Præcisionsstålrør koldtrukne ø25x2,5 EN10305-1+2 E235 CR1 (Sømløs)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90092720",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "27x2",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø27x2,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90604020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x40x2",
+                      "variant":  "EN10305-3",
+                      "desc":  "Svejste præcisionsstålrør 60x40x2,0 kv. E220+Cr S2 efter EN 10305-3/5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000028",
+                      "type":  "plate",
+                      "materialId":  "elgalv",
+                      "dimKey":  "1.5",
+                      "variant":  "",
+                      "desc":  "Elgalvaniserede plade 1,5 mm. DC01AM+ZE",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90082820",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "28x2",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø28x2,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90252515",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "25x25x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Præcisionsstålrør el-svejste 25x25x1,5 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90021620",
+                      "type":  "round_tube",
+                      "materialId":  "alu",
+                      "dimKey":  "16x2",
+                      "variant":  "",
+                      "desc":  "Aluminiumrør ø16x2,0 6060/6063",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90035424",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "80x2",
+                      "variant":  "",
+                      "desc":  "Rustfrie hf svejst stålrør 80x2 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90084030",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x3",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø40x3,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90087648",
+                      "type":  "round_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "76.1x5",
+                      "variant":  "Sømløs",
+                      "desc":  "Sømløse rør ø76,1x5 S355J2H EN10210",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90089968",
+                      "type":  "round_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "101.6x5",
+                      "variant":  "Sømløs",
+                      "desc":  "Sømløse rør Ø101,6X5,0mm S355J2H EN10210",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90089988",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "33.7x2",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Svejste runde rør Ø33,7X2,0 S235JRH (EN10219",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90093051",
+                      "type":  "round_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "31.8x8",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs Ø31,8 x 8,0 mm EN10210 S355J2H",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90093825",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "38x2.6",
+                      "variant":  "",
+                      "desc":  "Svejste runde S235JRH ø38x2,6",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90098050",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "80x5",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø80x5,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90991023",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "100x100x5",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør 100x100x5 S235JRH / EN 10219",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91083217",
+                      "type":  "round_tube",
+                      "materialId":  "rf316",
+                      "dimKey":  "33.7x2",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri rør Ø33,7x2 Slebet AISI 316/1.4404",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91087617",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "108x4",
+                      "variant":  "",
+                      "desc":  "Rustfri rør Ø108x4 AISI 1.4307/304",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91252530",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "25x25x3",
+                      "variant":  "",
+                      "desc":  "Rustfri stålrør 25x25x3.0 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000011",
+                      "type":  "plate",
+                      "materialId":  "elgalv",
+                      "dimKey":  "1",
+                      "variant":  "",
+                      "desc":  "El-forzinket plade 1 mm.",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90032535",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "25x3",
+                      "variant":  "Glødet",
+                      "desc":  "Rustfri rør Ø25x3,0 svejst EN 1.4301 / 1.4307, Glødet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90403020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x30x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 40x30x2,0 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90603020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x30x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Præcisionsstålrør 60x30x2,0 el-svejste EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91087615",
+                      "type":  "round_tube",
+                      "materialId":  "rf316",
+                      "dimKey":  "70x2",
+                      "variant":  "Mejerirør, Bejdset",
+                      "desc":  "Syrefast levnedsmiddelrør Ø70,0x2,00 mm EN 1.4404 ej glødet / bejdset",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91804031",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "80x40x3",
+                      "variant":  "Slebet K240",
+                      "desc":  "Rustfrie rør 80x40x3,00 EN 1.4301 slebet K240",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90032520",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "25x2",
+                      "variant":  "Bejdset, Glødet",
+                      "desc":  "Rustfri rør Ø25x2 svejst ( glødet ) Kva. 4301 Bejset glødet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90303015",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "30x30x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 30x30x1,5 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91251515",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "25x15x1.5",
+                      "variant":  "",
+                      "desc":  "Rustfri stålrør 25x15x1,5 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91404020",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "40x40x2",
+                      "variant":  "",
+                      "desc":  "Rustfri stålrør 40x40x2.0 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91804020",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "80x40x2",
+                      "variant":  "",
+                      "desc":  "Rustfri rør 80x40x2 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90082015",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "20x1.5",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø20x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000330",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "3",
+                      "variant":  "m. folie",
+                      "desc":  "ALUPLADE 3 MM 5754 H22/32+Foil ALMG 3",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90996060",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "100x50x6",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør 100x50x6,0 Koldformede S355J2H EN 10219 12,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030126",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "1.25",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri stålpl 1.25mm. bejset",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90503015",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x30x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 50x30x1,5 EN 10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90606020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x60x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 60x60x2 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000043",
+                      "type":  "plate",
+                      "materialId":  "elgalv",
+                      "dimKey":  "2",
+                      "variant":  "",
+                      "desc":  "Elgalvaniserede plade 2 mm",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90091215",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "12x1.5",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø12x1,5 EN 10305-1 og EN10305-2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90302020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "30x20x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 30x20x2 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030205",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "0.5",
+                      "variant":  "2B",
+                      "desc":  "Rustfri stålplade 0,5mm. koldvalsede 2B EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90091830",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "18x3",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø18x3,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90404030",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x40x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede Rør 40x40x3,0 S235JRH /EN 10219-1 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000341",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "6",
+                      "variant":  "Varmvalset",
+                      "desc":  "ALUPLADE 6 MM 5754 H111 varmtvalsede EN AW-5754",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90031221",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "12x2",
+                      "variant":  "",
+                      "desc":  "Rustfri rør Ø12x2,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90086024",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x2",
+                      "variant":  "EN10305-3",
+                      "desc":  "Præcisionsstålrør el-svejste Ø60x2,0 Din 2393 EN10305-3",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90091420",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "14x2",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø14x2,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030301",
+                      "type":  "plate",
+                      "materialId":  "rf316",
+                      "dimKey":  "3",
+                      "variant":  "",
+                      "desc":  "Rustfri Koldvalset plade 3.0 mm syrefast AISI 316 / 4404",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90151515",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "15x15x1.5",
+                      "variant":  "",
+                      "desc":  "Rør 15x15x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90705040",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "70x50x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør 70x50x4,0 S235 6,1 meter EN 10219",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90991014",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "100x100x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør 100x100x4,00 RHS EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90995122",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "100x50x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede 100x50x4 S235 EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90021020",
+                      "type":  "round_tube",
+                      "materialId":  "alu",
+                      "dimKey":  "10x2",
+                      "variant":  "",
+                      "desc":  "Alu.rør ø10x2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90021511",
+                      "type":  "round_tube",
+                      "materialId":  "alu",
+                      "dimKey":  "15x2",
+                      "variant":  "Bukkebar",
+                      "desc":  "Alu.rør ø15x2,0 6060/6063 Bukkebart",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030602",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "6",
+                      "variant":  "Varmvalset",
+                      "desc":  "Varmvalsede 304 stålplade 6.0mm EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90805040",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "80x50x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør 80x50x4 S235JRH EN 10219-1 og -2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91082223",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "22x2",
+                      "variant":  "Slebet K240",
+                      "desc":  "Rustfrie HF-svejste Ø22x2,0 slebet K240 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90093540",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "35x4",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø35x4,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90604040",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "60x40x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør 60x40x4,0 RHP st. 52-3 EN 10219-1 og -2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90804020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "80x40x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Præcisionsstålrør el-svejste 80x40x2,0 EN 10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90991618",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "160x160x6.3",
+                      "variant":  "EN10210",
+                      "desc":  "Rør 160x160x6,3 RHS S355 EN 10210-1 og -2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91084020",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "40x2",
+                      "variant":  "",
+                      "desc":  "Rustfri rør ø 40x2 304",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90201015",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "20x10x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 20x10x1,5 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90201515",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "20x15x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 20x15x1,5 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90402015",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x20x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Præcisionsstålrør 40x20x1,5 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90403030",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x30x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldtformede Rør 40x30x3,0 S235 JRH EN 10219",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90502515",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x25x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 50x25x1,5 EN 10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90995038",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "200x200x10",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede Rør 200x200x10,0 6,1 m EN 10219 S355J2H",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90995134",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "100x60x5",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede 100x60x5 EN 10219-1 og -2 / S355J2H 6,1 m",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90353530",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "35x35x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede rør 35x35x3,0 S235 JRH EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90404021",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x40x2",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør 40x40x2 Koldformede S235 JRH EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90404040",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "40x40x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede 40x40x4,0 S355J2H EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90503030",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x30x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør 50x30x3,0 S235 JRH EN 10219",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90606030",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x60x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør Koldformede 60x60x3 S235 EN 10219-1 og 2 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90606050",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "60x60x5",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede rør 60x60x5 st. S355J2H EN10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90808040",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "80x80x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør Koldformede 80x80x4,0 S235 JRH EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90808050",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "80x80x5",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede rør 80x80x5 S355J2H EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90082830",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "28x3",
+                      "variant":  "EN10305-3",
+                      "desc":  "Rør svejst ø28x3,0 EN-10305-3 ( E220+CR2s2 )",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030818",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "12x2",
+                      "variant":  "Sømløs",
+                      "desc":  "Rustfrie sømløse stålrør Ø12,0x2 mm EN 10216-5 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000344",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "8",
+                      "variant":  "",
+                      "desc":  "ALUPLADE 8 MM til laser AW 5754 H111",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90251515",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "25x15x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 25x15x1,5 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90352520",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "35x25x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 35x25x2,0 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90085030",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x3",
+                      "variant":  "EN10305-3, Glødet",
+                      "desc":  "Rør svejst ø50 x 3,0 Glødede EN 10305-3, E235 + N ( nbk )",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90093525",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "35x2.5",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø35x2,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90094025",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x2.5",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø40x2,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90603040",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x30x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør 60x30x4,0 EN 10219-1 og -2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90081420",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "14x2",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø14x2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90081915",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "19x1.5",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø19x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90082515",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "25x1.5",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø25x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90082520",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "25x2",
+                      "variant":  "EN10305-3",
+                      "desc":  "Præcisionsstålrør el-svejste Ø25x2,0 EN 10305-3 CR2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90083020",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "30x2",
+                      "variant":  "EN10305-3",
+                      "desc":  "Præcisionsstålrør el-svejste ø30x2,0 EN10305-3",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90086315",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "63.5x1.5",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø63,5x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90092040",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "20x4",
+                      "variant":  "Koldtr. EN10305",
+                      "desc":  "Præcisionsstålrør koldtrukne Ø20x4 EN10305-1+2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90092830",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "28x3",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø28x3,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90094040",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x4",
+                      "variant":  "Koldtr. EN10305",
+                      "desc":  "Præcisionsstålrør koldtrukne Ø40x4.0 EN10305-1+2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91087651",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "101.6x2.05",
+                      "variant":  "Mejerirør, Glødet",
+                      "desc":  "Rustfrie levnedsmiddelrør 101,6x2,05 mm EN 1.4301 glødede",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90082831",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "38x4",
+                      "variant":  "Koldtr. EN10305",
+                      "desc":  "Præcisionsstålrør koldtrukne Ø38x4 EN10305-1+2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90093840",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "38x4",
+                      "variant":  "Koldtr. EN10305",
+                      "desc":  "Præcisionsstålrør koldtrukne Ø38x4,0 EN10305-1+2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90404041",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x40x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "KoldformedeRrør 40x40x4,0 S235 JRH EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90604041",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x40x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede rør 60x40x4,0 S235 JRH EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90804050",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "80x40x5",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede Rør 80x40x5,0 6,1 meter S235 JRH EN 10219",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91087626",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "114.3x2",
+                      "variant":  "Slebet, Ej glødet",
+                      "desc":  "Rustfri rør Ø114,3x2,0 EN 1.4301 / 1.4307 uslebet, ej glødet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90402020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x20x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 40x20x2,0 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91087616",
+                      "type":  "round_tube",
+                      "materialId":  "rf316",
+                      "dimKey":  "88.9x2.6",
+                      "variant":  "Bejdset",
+                      "desc":  "Rør Ø88,9x2,6 EN 1.4404 Bejdset AISI(316)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90082630",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "26x3",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø26x3,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90482020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x20x2",
+                      "variant":  "Fladoval",
+                      "desc":  "Fladovale stålrør 40x20x2,0 Kvalitet CR1 S2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90021520",
+                      "type":  "round_tube",
+                      "materialId":  "alu",
+                      "dimKey":  "25x2",
+                      "variant":  "Bukkebar",
+                      "desc":  "Alu.rør ø25x2 AlmgSi Bukkebar-modnet til opgaven",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000064",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "6",
+                      "variant":  "Decaperet",
+                      "desc":  "SPO PLADE 6 MM St.52 decaperet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90015020",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x2",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri rør Ø50x2 Bejdset",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90081215",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "12x1.5",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø12x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90182015",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "20x1.5",
+                      "variant":  "Glødet",
+                      "desc":  "Rustfrie HF-svejste rør Ø20x1,5 Svejst Glødet Rustfrie stålrør EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90402515",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x25x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 40x25x1,5 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90093421",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "34x3",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø34x3,0 (koldtrukne) EN10305-1 el. 2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90084020",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x2",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø40x2,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90085040",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x4",
+                      "variant":  "Glødet",
+                      "desc":  "Rør ø50 x 4,0 Glødede NBK",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90093830",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "38x3",
+                      "variant":  "Koldtr. EN10305",
+                      "desc":  "Præcisionsstålrør koldtrukne Ø38x3,0 EN10305-1+2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90096045",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x4.5",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø60x4,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90602022",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x20x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør 60x20x3,0 Koldformede S235 JRH EN 10219",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90606051",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x60x5",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede Rør 60x60x5 S235 JRH EN10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90095030",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x3",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø50x3,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000311",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "1",
+                      "variant":  "1050A blød, m. folie",
+                      "desc":  "ALUPLADE 1,0 MM EN AW-5754 med folie 1050A EN 573-3/485-1-2-4",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90093530",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "35x3",
+                      "variant":  "Sømløs",
+                      "desc":  "Præcisionsstålrør Ø35x3,0 koldtrukne EN10305-1+2 (Sømløs)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90082815",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "28x1.5",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø28x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90704030",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "70x40x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede Rør70x40x3,0 S235 JRH EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90704040",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "70x40x4",
+                      "variant":  "",
+                      "desc":  "Rør 70x40x4,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90804030",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "80x40x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede Rør 80x40x3,0 S235 EN 10219",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91083530",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "35x3",
+                      "variant":  "Sømløs",
+                      "desc":  "Rustfri rør Ø35x3 Sømløst",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90301015",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "30x10x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 30x10x1,5 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90082215",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "22x1.5",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø22x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90092020",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "20x2",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø20x2,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90093020",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "30x2",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø30x2,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91995062",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "100x60x6",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri rør 100x60x6,0 EN 1.4301 Bejdset",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90092840",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "28x4",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø28x4,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "92000250",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "25",
+                      "variant":  "Decaperet",
+                      "desc":  "Varmtvalset dekaperet 25,0 MM S240JR EN 10025-2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91454520",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "45x45x2",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri rør 45x45x2,0 EN 1.4301 Slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90021526",
+                      "type":  "round_tube",
+                      "materialId":  "alu",
+                      "dimKey":  "25x3",
+                      "variant":  "Glødet, Bukkebar",
+                      "desc":  "Alu.rør ø25x3 EN AW-6060/6063 T4 Udglødet/modnet for bukning",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91505030",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x50x3",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri rør 50x50x3,00 EN 1.4301 Bejdset",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91603030",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "60x30x3",
+                      "variant":  "",
+                      "desc":  "Rustfri rør 60x30x3,0 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91606030",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "60x60x3",
+                      "variant":  "",
+                      "desc":  "Rustfri rør 60x60x3,0 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "96000585",
+                      "type":  "round_tube",
+                      "materialId":  "alu",
+                      "dimKey":  "32x3.5",
+                      "variant":  "Bukkebar",
+                      "desc":  "Alurør Ø32x3,5 EN AW-6060/6063 T4 Modnet for bukning",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90452520",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "45x25x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 45x25x2,0 EN 10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90034829",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "48.3x2",
+                      "variant":  "",
+                      "desc":  "Rustfri rør Ø48,3x2 1½\" Svejst, ikke gløede",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91087622",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "88.9x2",
+                      "variant":  "",
+                      "desc":  "Rustfri rør Ø88,9x2,0 Svejst rør",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91404030",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "40x40x3",
+                      "variant":  "",
+                      "desc":  "Rustfri stålrør 40x40x3,0 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90604030",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x40x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede rør 60x40x3,0 S235 EN 10219",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90027051",
+                      "type":  "square_tube",
+                      "materialId":  "alu",
+                      "dimKey":  "100x50x3",
+                      "variant":  "",
+                      "desc":  "Alu rør 100x50x3,0 EN AW-6060/6063 EN 10204",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030132",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "20",
+                      "variant":  "Varmvalset",
+                      "desc":  "Rustfri stålplade 20,0 mm EN 1.4301 Varmvalsede",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90252530",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "25x25x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør 25x25x3,0 EN 10219 -1 og -2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90505050",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "50x50x5",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede rør 50x50x5,0 S355J2H EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91995036",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "150x100x5",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri rør 150x100x5,0 EN 1.4301 Bejdset",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000079",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "2",
+                      "variant":  "Corten",
+                      "desc":  "Corten plade 2mm Kvalitet A/S355JOWP",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90995032",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "150x150x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Rør 150x150x4 S355 EN 10219-1 og -2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90089995",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "108x6.3",
+                      "variant":  "",
+                      "desc":  "Rør svejst Ø108,0x6,3 mm S235JRH + P235TR1",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91081014",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "10x1.5",
+                      "variant":  "",
+                      "desc":  "Rustfri rør Ø10x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91081510",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "15x1",
+                      "variant":  "Glødet",
+                      "desc":  "Rustfrie stålrør Ø15,0x1,0 glødede EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90995131",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "250x150x10",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede 250x150x10 EN 10219-1 og -2 / S355J2H 12,1 m",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91087613",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "76.1x2",
+                      "variant":  "Mejerirør, Ej glødet",
+                      "desc":  "Rustfrie levnedsmiddelrør Ø76,1x2,00 mm EN 1.4301 ej glødede",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000326",
+                      "type":  "plate",
+                      "materialId":  "alu",
+                      "dimKey":  "1",
+                      "variant":  "Lakeret RAL9005",
+                      "desc":  "LAKERET ALUPLADE 1,0 MM H44 RAL 9005 EN AW-3005",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90081620",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "16x2",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø16x2.0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90083021",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "30x2.5",
+                      "variant":  "EN10305-3",
+                      "desc":  "Præcisionsstålrør el-svejste ø30x2,5 EN10305-3",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90083515",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "35x1.5",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø35x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90083530",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "35x3",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø35x3,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90086022",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x3",
+                      "variant":  "Koldtr. EN10305",
+                      "desc":  "Svejste Runde Ø60x3,0 mm Koldt Præcisionstålrør EN 10305-2/E235+C",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90087615",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "76x1.5",
+                      "variant":  "EN10305-3",
+                      "desc":  "Præcisionsstålrør el-svejste Ø76x1,5 mm EN10305-3",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90087650",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "76.1x5",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Svejste runde Ø76,1x5,0 mm S235JRH + P235TR1 (EN10219+10217-1)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90092850",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "28x5",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø28x5,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90093850",
+                      "type":  "round_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "38x5",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø38x5,0 Stål 52",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90094220",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "42x2",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø42x2,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90087632",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "76.1x3.2",
+                      "variant":  "",
+                      "desc":  "Rør svejste sort medium Ø76,1x3,2 EN10255 21/2\"",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90804040",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "80x40x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede hulprofiler 80x40x4,0 S235 JRH EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90032522",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "25x2",
+                      "variant":  "Slebet, Bukkebar",
+                      "desc":  "Rustfri rør Ø25x2 slebet HUSK det skal være Bukkebart",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90081615",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "16x1.5",
+                      "variant":  "EN10305-3",
+                      "desc":  "Præcisionsstålrør el-svejste ø16x1,5 EN10305-3 (af koldbånd)",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90082516",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "25.4x1.5",
+                      "variant":  "",
+                      "desc":  "Rør svejst ø25,4x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90095051",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x5",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør ø50x5,0 EN 10305-4, E235+N, Sømløse hydraulikrør",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90095052",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x5",
+                      "variant":  "Koldtr. EN10305",
+                      "desc":  "Svejst Rør ø50x5,0 EN 10305-2, Kvalitet E235+N,i Koldteftertrukken",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90025151",
+                      "type":  "square_tube",
+                      "materialId":  "alu",
+                      "dimKey":  "50x50x3",
+                      "variant":  "",
+                      "desc":  "Alu rør 50x50x3,0 EN AW-6060/6063 EN 10204",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91202020",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "20x20x2",
+                      "variant":  "",
+                      "desc":  "Rustfri stålrør 20x20x2 EN 1.4301/TP.304 Uslebne",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91087620",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "76.1x1.6",
+                      "variant":  "Mejerirør",
+                      "desc":  "Rustfri rør Ø76,1x1,6 eftertrukne mejerirør",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90404050",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "40x40x5",
+                      "variant":  "EN10210",
+                      "desc":  "Rør 40x40x5,0 Celsius S355J2H / EN10210",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90505015",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x50x1.5",
+                      "variant":  "EN10305-5",
+                      "desc":  "Præcisionsstålrør el-svejste 50x50x1,5 6 meter EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91085116",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "51x1.5",
+                      "variant":  "",
+                      "desc":  "Rustfri rør Ø51x1,5 EN 1.4301/4307 HF-svejste",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91606050",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "60x60x5",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri rør 60 x 60 x 5,0 EN 1.4301 Bejdset",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91081042",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "104x2",
+                      "variant":  "Ej glødet",
+                      "desc":  "Rustfrie rør ø104,0x2,0 EN 1. 4301 ej glødede",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91087625",
+                      "type":  "round_tube",
+                      "materialId":  "rf316",
+                      "dimKey":  "129x2",
+                      "variant":  "",
+                      "desc":  "Rustfri rør 316 Ø129x2 Syrefast",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91087670",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "114.3x2",
+                      "variant":  "",
+                      "desc":  "Rustfri rør(304) Ø114,3x2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91505031",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x50x3",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri rør 50x50x3,00 Slebet Korn 220/240 1.4301/1.4307",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91504021",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x40x2",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri 50x40x2,0 Slebet EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91604016",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "60x40x1.5",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri rør 60x40x1,5 EN 1.4301 Slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91606031",
+                      "type":  "square_tube",
+                      "materialId":  "rf316",
+                      "dimKey":  "60x60x3",
+                      "variant":  "",
+                      "desc":  "Rustfri rør 60x60x3,0 EN 1.4571/4404 Syrefast",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91606032",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "60x60x3",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri rør 60x60x3,0 EN 1.4301 Slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91707030",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "70x70x3",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri rør 70x70x3,0 EN 1.4301 Slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91808050",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "80x80x5",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri rør 80x80x5,0 EN 1.4301 Bejdset",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90101010",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "10x10x1",
+                      "variant":  "",
+                      "desc":  "Rør 10x10x1,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90202020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "20x20x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Præcisionsstålrør 20x20x2 EN10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90033818",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x2",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri rør Ø50x2,0 Slebet EN 1.4301/4307",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90034240",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "42.4x2",
+                      "variant":  "Ej glødet",
+                      "desc":  "Rustfri rør Ø42,4x2,00 EN 1.4301 ej glødede",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90104530",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "45x3",
+                      "variant":  "",
+                      "desc":  "Rustfri HF svejst rør ø45x3,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91085017",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x1.5",
+                      "variant":  "Glødet",
+                      "desc":  "Rustfri rør svejst Ø 50x1,5 mm EN 1.4301 / 1.4307, Glødet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91086020",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "60.3x2",
+                      "variant":  "Ej glødet",
+                      "desc":  "Rustfri rør ø 60,3x2 EN 1.4301 ej glødede",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91086915",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "70x2",
+                      "variant":  "Bejdset, Ej glødet",
+                      "desc":  "Svejste Rustfri rør Ø70x2 1.4307 bejdset ej glødet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91503030",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x30x3",
+                      "variant":  "",
+                      "desc":  "Rustfrie svejste rør 50x30x3,0 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91804040",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "80x40x4",
+                      "variant":  "",
+                      "desc":  "Rustfri rør 80x40x4,0 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000225",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "25",
+                      "variant":  "S355J2+N, Varmvalset",
+                      "desc":  "25.0 mm Varmvalset plade Co2 reduceret S355J2+N",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030819",
+                      "type":  "round_tube",
+                      "materialId":  "rf316",
+                      "dimKey":  "12x2",
+                      "variant":  "Sømløs",
+                      "desc":  "Rustfrie sømløse stålrør Ø12,0x2 mm (316) EN 10216-5 EN 1.4541 syrefast",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90031215",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "12x1.5",
+                      "variant":  "",
+                      "desc":  "Rustfri rør Ø12x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90031423",
+                      "type":  "round_tube",
+                      "materialId":  "rf316",
+                      "dimKey":  "14x2",
+                      "variant":  "Sømløs",
+                      "desc":  "Rustfri rør Ø14x2,0 Sømløst EN 10216-5 EN 1.4571",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90031920",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "19x1.5",
+                      "variant":  "",
+                      "desc":  "Rustfri rør Ø19x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91082225",
+                      "type":  "round_tube",
+                      "materialId":  "rf316",
+                      "dimKey":  "22x2",
+                      "variant":  "Glødet",
+                      "desc":  "Svejst Rustfri rør Ø22x2 EN 1.4404 / 316L, Glødet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91083014",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "30x1.5",
+                      "variant":  "Glødet",
+                      "desc":  "Rustfrie stålrør Ø30x1,5 304 glødede EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91083017",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "30x1.5",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri rør Ø30x1,5 304 Slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91083026",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "30x2",
+                      "variant":  "Slebet K240",
+                      "desc":  "Rustfrie HF-svejste stålrør Ø30x2,0 slebet K240 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91353515",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "35x35x1.5",
+                      "variant":  "",
+                      "desc":  "Rustfri rør 35x35x1,5 EN 1.4301 / 304",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91353520",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "35x35x2",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri rør 35x35x2 EN 1.4301 Bejdeset materiale",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91403015",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "40x30x2",
+                      "variant":  "",
+                      "desc":  "Rustfri svejste rør 40x30x2 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91502520",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x25x2",
+                      "variant":  "",
+                      "desc":  "Rustfri stålrør 50x25x2,0 EN 1.4301/4307",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91505020",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x50x2",
+                      "variant":  "",
+                      "desc":  "Rustfri rør 50x50x2,0 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91604015",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "60x40x1.5",
+                      "variant":  "",
+                      "desc":  "Rustfri rør 60x40x1,5 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90022004",
+                      "type":  "round_tube",
+                      "materialId":  "alu",
+                      "dimKey":  "20x4",
+                      "variant":  "",
+                      "desc":  "Alu.rør ø20x4",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90024043",
+                      "type":  "square_tube",
+                      "materialId":  "alu",
+                      "dimKey":  "40x20x2",
+                      "variant":  "",
+                      "desc":  "Alu rør 40x20x2,0 EN AW-6060/6063 EN 10204",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90024257",
+                      "type":  "round_tube",
+                      "materialId":  "alu",
+                      "dimKey":  "35x4",
+                      "variant":  "",
+                      "desc":  "Aluminiumrør Ø35x4mm legering 6060/6063",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90024258",
+                      "type":  "round_tube",
+                      "materialId":  "alu",
+                      "dimKey":  "35x5",
+                      "variant":  "",
+                      "desc":  "Aluminiumrør Ø35x5mm legering 6060/6063",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90502521",
+                      "type":  "square_tube",
+                      "materialId":  "alu",
+                      "dimKey":  "50x25x2",
+                      "variant":  "",
+                      "desc":  "Aluminiumrør 50x25x2,0 rektangulær, legering 6060/6063",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91202012",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "20x20x1.25",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri stålrør 20x20x1.25 EN 1.4301 Bejdset",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91202015",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "20x20x1.5",
+                      "variant":  "Bejdset",
+                      "desc":  "Rustfri stålrør 20x20x1.5 EN 1.4301 Bejdset",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91302015",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "30x20x1.5",
+                      "variant":  "",
+                      "desc":  "Rustfristål rør 30x20x1,5 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91303030",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "30x30x1.5",
+                      "variant":  "",
+                      "desc":  "Rustfri stålrør 30x30x1,5 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90084233",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "42x2",
+                      "variant":  "Koldtr. EN10305",
+                      "desc":  "Præcisionsstålrør koldtrukne Ø42,0x2,0 EN10305-1+2",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91992020",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "100x20x2",
+                      "variant":  "",
+                      "desc":  "Rustfri rør 100x20x2 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90000226",
+                      "type":  "plate",
+                      "materialId":  "s355",
+                      "dimKey":  "4",
+                      "variant":  "S355J2, Varmvalset",
+                      "desc":  "4,0 mm Varmtvalset plade S355J2 SI max. 0,03",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90703020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "70x30x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 70x30x2,0 EN 10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90404031",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "40x40x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede 40x40x3,0 S355 J2H EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90504020",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "50x40x2",
+                      "variant":  "EN10305-5",
+                      "desc":  "Rør 50x40x2,0 EN 10305-5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91085016",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x1.5",
+                      "variant":  "Sømløs",
+                      "desc":  "Rustfri rør sømløs Ø 50 x 1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91086016",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "60.3x1.6",
+                      "variant":  "",
+                      "desc":  "Rustfri rør ø 60,3x1,6",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "97002039",
+                      "type":  "round_tube",
+                      "materialId":  "rf316",
+                      "dimKey":  "101.6x2",
+                      "variant":  "Mejerirør",
+                      "desc":  "Rør Ø101,6x2 Rustfri EN 1.4404 Dairy tube H2, mejerirør",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90083230",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "32x3",
+                      "variant":  "",
+                      "desc":  "RUNDE SV.STÅLRØR Ø32x3,0 E220+CR2 Eller 235+N",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90991617",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "160x160x6",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede Rør 160x160x6,0 S355J2H EN 10219 15,1 neter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90996030",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "120x60x3",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede Rør120x60x3 S235 JRH EN 10219",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90082220",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "22x2",
+                      "variant":  "",
+                      "desc":  "Præcisionsstålrør el-svejst ø22x2,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030213",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "0.8",
+                      "variant":  "Slebet K240, m. folie",
+                      "desc":  "Rustfrie stålplader 0,8 mm slebne K.240 m/folie EN 1.4301 koldvalsede 2B",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90606040",
+                      "type":  "square_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x60x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede hulprofiler 60x60x4 S235 JRH EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91505021",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x50x2",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri rør 50x50x2,0 EN 1.4301 Slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90707040",
+                      "type":  "square_tube",
+                      "materialId":  "s355",
+                      "dimKey":  "70x70x4",
+                      "variant":  "Koldf. EN10219",
+                      "desc":  "Koldformede Rør 70x70x4,0 S355J2H EN 10219 6,1 meter",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91808085",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "80x80x3",
+                      "variant":  "Slebet K240",
+                      "desc":  "Rustfri rør 80x80x3,0 Slebet K240 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91402015",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "40x20x1.5",
+                      "variant":  "",
+                      "desc":  "Rustfri stålrør 40x20x1,5 EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90094030",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "40x3",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø40x3",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91082230",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "22x3",
+                      "variant":  "",
+                      "desc":  "Rustfri rør Ø22x3 Wst.",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91083218",
+                      "type":  "round_tube",
+                      "materialId":  "rf316",
+                      "dimKey":  "33.7x2",
+                      "variant":  "",
+                      "desc":  "Rustfri rør Ø33,7x2 AISI 316/1.4404",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91083315",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "32x1.5",
+                      "variant":  "",
+                      "desc":  "Rustfri rør Ø32x1,5",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91087655",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "254x2",
+                      "variant":  "Ej glødet",
+                      "desc":  "Rustfri rør 254,0x2,00mm N 1. 4301 ej glødede",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91087656",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "168.3x4",
+                      "variant":  "",
+                      "desc":  "Rustfri rør Ø168,3x4,00mm N 1. 4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91087657",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "304x2",
+                      "variant":  "Ej glødet",
+                      "desc":  "Rustfri rør 304,0x2,00mm N 1. 4301 ej glødede",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91995045",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "100x100x4",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri rør 100x100x4,0 EN 1.4301 Slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91301515",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "30x15x1.5",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfristål rør 30x15x1,5 EN 1.4301 Uslebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91085021",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x2",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri rør ø50 x 2,0 EN 1.4301 SLEBET",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030214",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "1.25",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri stålplade 1,25mm. 1,4301 Slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030230",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "2",
+                      "variant":  "Blankglødet 2R, m. folie",
+                      "desc":  "Rustfrie stålplader 2,00 blankglødede EN1.4301 Med laserfolie",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030305",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "3",
+                      "variant":  "Blankglødet 2R, m. folie",
+                      "desc":  "Rustfri stålplade 3.0 mm Blankglødede 2R Med fiberlaserfolie EN ISO 9445",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91084024",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "42.4x2",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri rør Ø42,4x2 Slebet EN 1.4301",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "92000151",
+                      "type":  "plate",
+                      "materialId":  "s235",
+                      "dimKey":  "16",
+                      "variant":  "Decaperet",
+                      "desc":  "16,0 mm Varmtvalsede decaperede plade",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90096050",
+                      "type":  "round_tube",
+                      "materialId":  "s235",
+                      "dimKey":  "60x5",
+                      "variant":  "Sømløs",
+                      "desc":  "Rør sømløs ø60x5,0",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91082830",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "28x3",
+                      "variant":  "Sømløs",
+                      "desc":  "Rustfri rør Ø28x3 sømløst Wst.",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91402016",
+                      "type":  "square_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "40x20x1.5",
+                      "variant":  "Slebet",
+                      "desc":  "Rustfri stålrør 40x20x1,5 EN 1.4301 Slebet",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "90030229",
+                      "type":  "plate",
+                      "materialId":  "rf304",
+                      "dimKey":  "0.8",
+                      "variant":  "Blankglødet 2R, m. folie",
+                      "desc":  "Rustfrie stålplade 0,8 mm blankglødede EN 1.4301 med folie",
+                      "lemuCode":  ""
+                  },
+                  {
+                      "code":  "91085020",
+                      "type":  "round_tube",
+                      "materialId":  "rf304",
+                      "dimKey":  "50x2",
+                      "variant":  "",
+                      "desc":  "Rustfri rør ø50 x 2,0 EN 1.4301",
+                      "lemuCode":  ""
+                  }
+              ]
+}

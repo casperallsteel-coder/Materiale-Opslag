@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lemu Materiale- &amp; Prisopslag</title>
+  <meta name="description" content="Hurtigt værksteds- og kontoropslag for stål- og aluminiumsdimensioner med vægtberegning, vejledende priser, eget varenummer-bibliotek og direkte live-søgning.">
+  <meta name="theme-color" id="meta-theme-color" content="#f3f6fa">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Prisopslag">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("lemu_prisopslag_theme_v1") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          var meta = document.getElementById("meta-theme-color");
+          if (meta) meta.setAttribute("content", "#0b0f14");
+        }
+      } catch (_e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+            <rect x="7" y="7" width="10" height="10" rx="1"></rect>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Lemu Materiale- &amp; Prisopslag</h1>
+          <p class="subtitle">Hurtig vægtberegning, vejledende priser ekskl. moms og direkte opslag hos Lemu, Hatten, Dacapo &amp; INOX</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" id="install-pwa-btn" class="btn btn-install hidden" title="Installér som app på skrivebord eller hjemmeskærm">
+          <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Installér app</span>
+        </button>
+
+        <button type="button" id="toggle-library-btn" class="btn btn-secondary" aria-expanded="false" aria-controls="library-panel">
+          <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+          </svg>
+          <span>Bibliotek</span>
+          <span id="library-count-badge" class="badge badge-info">407</span>
+          <span id="library-unsynced-badge" class="badge badge-accent hidden"></span>
+        </button>
+
+        <button type="button" id="toggle-prices-btn" class="btn btn-secondary" aria-expanded="false" aria-controls="prices-panel">
+          <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+          </svg>
+          <span>Juster kg-priser</span>
+          <span id="custom-rates-badge" class="badge badge-accent hidden">Tilpasset</span>
+        </button>
+
+        <button type="button" id="toggle-theme-btn" class="btn btn-secondary btn-icon-only" title="Skift mellem lyst og mørkt design" aria-label="Skift mellem lyst og mørkt design">
+          <svg id="theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Collapsible Library Panel (bibliotek.json + GitHub Sync) -->
+    <section id="library-panel" class="panel library-panel hidden" aria-label="Varenummer-bibliotek">
+      <div class="panel-header">
+        <div>
+          <h2>Varenummer-bibliotek (<code>bibliotek.json</code>)</h2>
+          <p id="library-status-text" class="panel-desc">Indlæser bibliotek...</p>
+        </div>
+        <div class="panel-toolbar">
+          <button type="button" id="push-github-btn" class="btn btn-primary btn-sm hidden">
+            <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 16 12 12 8 16"></polyline>
+              <line x1="12" y1="12" x2="12" y2="21"></line>
+              <path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"></path>
+            </svg>
+            <span>Gem til GitHub</span>
+          </button>
+          <button type="button" id="download-library-json-btn" class="btn btn-secondary btn-sm">
+            <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download bibliotek.json</span>
+          </button>
+          <button type="button" id="export-library-csv-btn" class="btn btn-ghost btn-sm">
+            <span>Eksportér CSV</span>
+          </button>
+          <button type="button" id="import-library-btn" class="btn btn-ghost btn-sm">
+            <span>Importér JSON/CSV</span>
+          </button>
+          <input type="file" id="import-library-file" accept=".json,.csv,application/json,text/csv" class="sr-only">
+          <button type="button" id="toggle-gh-settings-btn" class="btn btn-ghost btn-sm" aria-expanded="false">
+            <span>GitHub-opsætning</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Optional Direct GitHub Commit Settings -->
+      <div id="gh-settings-box" class="gh-settings-box hidden">
+        <div class="gh-settings-grid">
+          <label class="field">
+            <span>GitHub Repo (<code>ejer/repo</code>)</span>
+            <input type="text" id="gh-repo-input" class="text-input" placeholder="f.eks. mitnavn/lemu-prisopslag" autocomplete="off">
+          </label>
+          <label class="field">
+            <span>Branch</span>
+            <input type="text" id="gh-branch-input" class="text-input" placeholder="main" value="main" autocomplete="off">
+          </label>
+          <label class="field">
+            <span>GitHub Token (Fine-grained, Contents: Read &amp; Write)</span>
+            <input type="password" id="gh-token-input" class="text-input" placeholder="github_pat_..." autocomplete="off">
+          </label>
+        </div>
+        <div class="gh-settings-footer">
+          <p class="gh-hint">Valgfrit: Gemmes kun i din egen browser. Når dette er udfyldt, kan nye varenumre gemmes direkte i <code>bibliotek.json</code> på GitHub med ét klik. Uden token bruger du blot <strong>Download bibliotek.json</strong> og trækker filen ind i GitHub.</p>
+          <div class="gh-actions">
+            <button type="button" id="clear-gh-settings-btn" class="btn btn-danger-ghost btn-sm">Ryd opsætning</button>
+            <button type="button" id="save-gh-settings-btn" class="btn btn-primary btn-sm">Gem GitHub-opsætning</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Library Filter & Table -->
+      <div class="library-controls">
+        <input type="text" id="library-filter-input" class="text-input library-filter-input" placeholder="Filtrér i biblioteket (varenr., mål, materiale, beskrivelse)...">
+        <div class="segmented" role="group" aria-label="Filtrér bibliotekstype">
+          <button type="button" class="seg-btn lib-tab-btn active" data-lib-filter="all">Alle</button>
+          <button type="button" class="seg-btn lib-tab-btn" data-lib-filter="plate">Plader</button>
+          <button type="button" class="seg-btn lib-tab-btn" data-lib-filter="tube">Rør</button>
+          <button type="button" class="seg-btn lib-tab-btn" data-lib-filter="local">Nye / ændrede</button>
+        </div>
+      </div>
+
+      <div class="library-table-wrap">
+        <table class="rates-table library-table">
+          <thead>
+            <tr>
+              <th>Vores varenr.</th>
+              <th>Type &amp; mål</th>
+              <th>Materiale</th>
+              <th>Variant / Beskrivelse</th>
+              <th>Lemu varenr.</th>
+              <th class="num">Handling</th>
+            </tr>
+          </thead>
+          <tbody id="library-table-body">
+            <!-- Populated by app.js -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Collapsible Price Settings Panel -->
+    <section id="prices-panel" class="panel prices-panel hidden" aria-label="Juster vejledende Lemu kg-priser">
+      <div class="panel-header">
+        <div>
+          <h2>Vejledende Lemu kg-priser (ekskl. moms)</h2>
+          <p class="panel-desc">Ændringer gemmes automatisk lokalt i din browser. Brug eksport/import til at dele satser med kolleger.</p>
+        </div>
+        <div class="panel-toolbar">
+          <button type="button" id="export-rates-btn" class="btn btn-ghost btn-sm">
+            <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Eksportér JSON</span>
+          </button>
+          <button type="button" id="import-rates-btn" class="btn btn-ghost btn-sm">
+            <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            <span>Importér JSON</span>
+          </button>
+          <input type="file" id="import-rates-file" accept=".json,application/json" class="sr-only">
+          <button type="button" id="reset-rates-btn" class="btn btn-danger-ghost btn-sm">
+            <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="1 4 1 10 7 10"></polyline>
+              <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+            </svg>
+            <span>Nulstil til standard</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="rates-table-wrap">
+        <table class="rates-table">
+          <thead>
+            <tr>
+              <th>Materialekvalitet</th>
+              <th class="num">Massefylde</th>
+              <th class="num">Plade (kr./kg)</th>
+              <th class="num">Rør (kr./kg)</th>
+            </tr>
+          </thead>
+          <tbody id="rates-editor-body">
+            <!-- Populated by app.js -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Main Search Card -->
+    <main>
+      <section class="search-card" aria-label="Søg efter dimension eller materiale">
+        <div class="search-row">
+          <div class="search-input-wrap">
+            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="text"
+              id="search-input"
+              class="search-input"
+              placeholder="Indtast dimension eller varenr., f.eks. 90x50x4 rør, Ø48,3x3,2, 10mm plade eller 90000212..."
+              autocomplete="off"
+              spellcheck="false"
+              aria-label="Dimension eller søgetekst"
+            >
+            <button type="button" id="clear-search-btn" class="clear-btn hidden" title="Ryd søgefelt (Esc)" aria-label="Ryd søgefelt">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+
+          <a
+            id="main-lemu-link"
+            href="https://www.lemu.dk/da/soegning?query="
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary lemu-main-btn"
+          >
+            <span>Søg live på Lemu.dk</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <!-- Direkte live-søgning hos øvrige leverandører -->
+        <div class="suppliers-bar" role="group" aria-label="Søg live hos øvrige leverandører">
+          <span class="controls-label">Søg også live hos:</span>
+          <a id="main-hatten-link" href="https://www.hatten.dk/search?q=" target="_blank" rel="noopener noreferrer" class="supplier-pill supplier-hatten">
+            <span>Hatten.dk</span><span aria-hidden="true">↗</span>
+          </a>
+          <a id="main-dacapo-link" href="https://dacapo.com/da/" target="_blank" rel="noopener noreferrer" class="supplier-pill supplier-dacapo">
+            <span>Dacapo <small>(Rustfri)</small></span><span aria-hidden="true">↗</span>
+          </a>
+          <a id="main-inox-link" href="https://www.inox.dk/da-dk/search?q=" target="_blank" rel="noopener noreferrer" class="supplier-pill supplier-inox">
+            <span>INOX.dk <small>(Rustfri)</small></span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <!-- Quick examples & bar length selector -->
+        <div class="controls-row">
+          <div class="quick-examples" role="group" aria-label="Hurtig-eksempler">
+            <span class="controls-label">Eksempler:</span>
+            <button type="button" class="chip" data-query="90x50x4 rør">90x50x4 rør</button>
+            <button type="button" class="chip" data-query="40x40x3 rør">40x40x3 rør</button>
+            <button type="button" class="chip" data-query="Ø48,3x3,2 rør">Ø48,3x3,2 rør</button>
+            <button type="button" class="chip" data-query="10mm plade">10mm plade</button>
+            <button type="button" class="chip" data-query="1000x2000x3 plade">1000x2000x3 plade</button>
+          </div>
+
+          <div class="bar-length-control" id="bar-length-control" role="group" aria-label="Stanglængde for rør">
+            <span class="controls-label">Stanglængde:</span>
+            <div class="segmented">
+              <button type="button" class="seg-btn active" data-length="6" aria-pressed="true">6 m</button>
+              <button type="button" class="seg-btn" data-length="12" aria-pressed="false">12 m</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Status Bar (detected dimension, switch mode button, matched material filter) -->
+      <section id="status-bar" class="status-bar hidden" aria-live="polite">
+        <div class="status-left">
+          <span id="status-type-pill" class="type-pill"></span>
+          <span id="status-summary" class="status-summary"></span>
+          <span id="status-filter-pill" class="filter-pill hidden"></span>
+        </div>
+        <div class="status-right">
+          <button type="button" id="switch-mode-btn" class="btn btn-switch hidden">
+            <!-- Populated dynamically: Skift til Plade / Skift til Firkantrør -->
+          </button>
+          <span id="status-lemu-query" class="lemu-query-hint"></span>
+        </div>
+      </section>
+
+      <!-- Results Area -->
+      <section id="results-section" class="results-section" aria-label="Resultater">
+        <!-- Empty / Welcome State -->
+        <div id="empty-state" class="empty-state">
+          <div class="empty-grid">
+            <div class="hint-card">
+              <div class="hint-title">Firkantrør / profilrør</div>
+              <div class="hint-examples"><code>90x50x4</code> · <code>40x40x3 rør</code> · <code>80×80×5 s355</code></div>
+              <p>Beregner kg/m, stangvægt og vejledende pris for 6 m eller 12 m.</p>
+            </div>
+            <div class="hint-card">
+              <div class="hint-title">Rundt rør</div>
+              <div class="hint-examples"><code>Ø48,3x3,2</code> · <code>d50x2</code> · <code>60x3 rør rustfri</code></div>
+              <p>Genkender Ø, d eller to mål og renser søgningen til lemu.dk.</p>
+            </div>
+            <div class="hint-card">
+              <div class="hint-title">Plader (mål eller tykkelse)</div>
+              <div class="hint-examples"><code>10mm plade</code> · <code>1,5 mm</code> · <code>1000x2000x3</code></div>
+              <p>Viser pris pr. m² og pr. plade samt både jeres egne og Lemu-varenumre.</p>
+            </div>
+            <div class="hint-card">
+              <div class="hint-title">Materialefilter &amp; varenumre</div>
+              <div class="hint-examples"><code>s355</code> · <code>rustfri</code> · <code>90000212</code> · <code>HEB 100</code></div>
+              <p>Slå direkte op på eget varenr./Lemu-varenr., filtrér kvalitet eller søg fritekst.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Validation Error State -->
+        <div id="error-state" class="fallback-card hidden" role="alert">
+          <h2 id="error-title">Ugyldig dimension</h2>
+          <p id="error-message"></p>
+        </div>
+
+        <!-- Free-text Fallback State -->
+        <div id="fallback-state" class="fallback-card hidden">
+          <div class="fallback-head">
+            <div>
+              <h2>Direkte live-opslag hos leverandører</h2>
+              <p id="fallback-desc">Søgeteksten blev ikke genkendt som en standard rør- eller pladedimension. Brug genvejene herunder til direkte opslag hos Lemu, Hatten, Dacapo og INOX:</p>
+            </div>
+          </div>
+          <div id="fallback-buttons" class="fallback-buttons">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <!-- Results Table -->
+        <div id="results-table-wrap" class="results-table-wrap hidden">
+          <table class="results-table">
+            <thead id="results-thead">
+              <!-- Populated by app.js -->
+            </thead>
+            <tbody id="results-tbody">
+              <!-- Populated by app.js -->
+            </tbody>
+          </table>
+        </div>
+
+        <p id="results-footnote" class="results-footnote hidden">
+          Alle priser er vejledende (ekskl. moms) baseret på teoretisk vægt og indstillede kg-satser. Klik på leverandør-links (<strong>Lemu.dk</strong>, <strong>Hatten.dk</strong>, <strong>Dacapo</strong> eller <strong>INOX.dk</strong>) for eksakte dagspriser, rabat og lagerstatus med dit browser-login.
+        </p>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>Lemu Materiale- &amp; Prisopslag · 100% lokal beregning i browseren</span>
+      <span class="footer-shortcut">Tip: Tryk <kbd>/</kbd> for at søge · <kbd>Esc</kbd> for at rydde</span>
+    </footer>
+  </div>
+
+  <!-- Modal: Gem nyt varenummer i biblioteket -->
+  <div id="save-item-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-title">Gem under varenummer</h2>
+          <p id="modal-context" class="modal-context"></p>
+        </div>
+        <button type="button" id="modal-close-btn" class="clear-btn modal-close" aria-label="Luk vindue">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <form id="save-item-form" class="modal-form">
+        <label class="field">
+          <span>Vores varenummer *</span>
+          <input type="text" id="modal-code-input" class="text-input" required placeholder="f.eks. 90001234" autocomplete="off">
+        </label>
+
+        <div class="modal-two-col">
+          <label class="field">
+            <span>Variant / kort mærkat <small>(valgfrit)</small></span>
+            <input type="text" id="modal-variant-input" class="text-input" placeholder="f.eks. EN 10219, Slebet, S355J2C+N" autocomplete="off">
+          </label>
+          <label class="field">
+            <span>Lemu varenummer <small>(valgfrit)</small></span>
+            <input type="text" id="modal-lemu-input" class="text-input" placeholder="f.eks. JPR43610" autocomplete="off">
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Beskrivelse <small>(valgfrit)</small></span>
+          <input type="text" id="modal-desc-input" class="text-input" placeholder="f.eks. Firkantrør 90x50x4 S355" autocomplete="off">
+        </label>
+
+        <p id="modal-error" class="modal-error hidden" role="alert"></p>
+
+        <div class="modal-footer">
+          <button type="button" id="modal-cancel-btn" class="btn btn-ghost">Annuller</button>
+          <button type="submit" id="modal-submit-btn" class="btn btn-primary">Gem i bibliotek</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
